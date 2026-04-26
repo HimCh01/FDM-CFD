@@ -1,0 +1,33 @@
+[{
+		"file":	"E:\\CFD-CPP\\CFD\\FDM\\main.cpp",
+		"directory":	"E:\\CFD-CPP\\CFD\\FDM",
+		"command":	"C:/MinGW/bin/g++.exe -c E:\\CFD-CPP\\CFD\\FDM\\main.cpp -o E:\\CFD-CPP\\CFD\\FDM\\main.cpp.o -target mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++ -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\backward -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include -Ic:\\MinGW\\include -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include-fixed -Ic:\\MinGW\\mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"E:\\CFD-CPP\\CFD\\FDM\\MESH.h",
+		"directory":	"E:\\CFD-CPP\\CFD\\FDM",
+		"command":	"C:/MinGW/bin/g++.exe -c E:\\CFD-CPP\\CFD\\FDM\\MESH.h -o E:\\CFD-CPP\\CFD\\FDM\\MESH.h.o -target mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++ -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\backward -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include -Ic:\\MinGW\\include -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include-fixed -Ic:\\MinGW\\mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"E:\\CFD-CPP\\CFD\\FDM\\functions.h",
+		"directory":	"E:\\CFD-CPP\\CFD\\FDM",
+		"command":	"C:/MinGW/bin/g++.exe -c E:\\CFD-CPP\\CFD\\FDM\\functions.h -o E:\\CFD-CPP\\CFD\\FDM\\functions.h.o -target mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++ -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\backward -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include -Ic:\\MinGW\\include -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include-fixed -Ic:\\MinGW\\mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"E:\\CFD-CPP\\CFD\\FDM\\fields.h",
+		"directory":	"E:\\CFD-CPP\\CFD\\FDM",
+		"command":	"C:/MinGW/bin/g++.exe -c E:\\CFD-CPP\\CFD\\FDM\\fields.h -o E:\\CFD-CPP\\CFD\\FDM\\fields.h.o -target mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++ -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\backward -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include -Ic:\\MinGW\\include -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include-fixed -Ic:\\MinGW\\mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"E:\\CFD-CPP\\CFD\\FDM\\createfield.h",
+		"directory":	"E:\\CFD-CPP\\CFD\\FDM",
+		"command":	"C:/MinGW/bin/g++.exe -c E:\\CFD-CPP\\CFD\\FDM\\createfield.h -o E:\\CFD-CPP\\CFD\\FDM\\createfield.h.o -target mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++ -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\backward -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include -Ic:\\MinGW\\include -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include-fixed -Ic:\\MinGW\\mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"E:\\CFD-CPP\\CFD\\FDM\\MESH.cpp",
+		"directory":	"E:\\CFD-CPP\\CFD\\FDM",
+		"command":	"C:/MinGW/bin/g++.exe -c E:\\CFD-CPP\\CFD\\FDM\\MESH.cpp -o E:\\CFD-CPP\\CFD\\FDM\\MESH.cpp.o -target mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++ -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\backward -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include -Ic:\\MinGW\\include -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include-fixed -Ic:\\MinGW\\mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"E:\\CFD-CPP\\CFD\\FDM\\fields.cpp",
+		"directory":	"E:\\CFD-CPP\\CFD\\FDM",
+		"command":	"C:/MinGW/bin/g++.exe -c E:\\CFD-CPP\\CFD\\FDM\\fields.cpp -o E:\\CFD-CPP\\CFD\\FDM\\fields.cpp.o -target mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++ -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\backward -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include -Ic:\\MinGW\\include -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include-fixed -Ic:\\MinGW\\mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall"
+	}, {
+		"file":	"E:\\CFD-CPP\\CFD\\FDM\\fdoperations.h",
+		"directory":	"E:\\CFD-CPP\\CFD\\FDM",
+		"command":	"C:/MinGW/bin/g++.exe -c E:\\CFD-CPP\\CFD\\FDM\\fdoperations.h -o E:\\CFD-CPP\\CFD\\FDM\\fdoperations.h.o -target mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++ -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\mingw32 -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++\\backward -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include -Ic:\\MinGW\\include -Ic:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include-fixed -Ic:\\MinGW\\mingw32\\include -I. -I.  -gdwarf-2  -O0  -Wall"
+	}]
